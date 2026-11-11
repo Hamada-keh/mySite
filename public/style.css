@@ -1,0 +1,98 @@
+header {
+    display: flex;
+    align-items: center;              /* vertically center everything on the row */
+    justify-content: space-between;  /* title pinned left, nav pinned right */
+    gap: 20px;                       /* safety spacing between them */
+    color: lightgray;
+    padding: 20px 25%;
+    text-align: left;
+    font-size: 12pt;
+    font-family: Arial;
+    font-weight: normal;
+    /*margin: 10px 25%;*/
+    background-color: grey;
+}
+
+header h1 {
+    margin: 0;    /* h1's default margin would add weird extra height */
+    color: black;
+    font-size: 12pt;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;   /* removes underline */
+    margin-left: 15px;       /* space between the links */
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+main {
+    flex: 1;
+    padding: 10px 25%;
+    /*text-align: left;*/
+    /*font-size: 30pt;*/
+    font-family: Arial;
+    /*font-weight: bold;*/
+    color: lightgray;
+    background-color: grey;
+}
+main h1 {
+    font-size: 70pt;
+    text-align: center;
+    white-space: nowrap;
+    font-family: Arial;
+    font-weight: bold;
+    padding: 50px 0;
+}
+
+
+footer {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 0px;
+}
+
+.square {
+    width: 400px;
+    height: 400px;
+    background-color: dimgrey;
+    border-color: white;
+    border-radius: 0pt;
+    border-width: 30pt;
+    padding: 10px 20px;
+    font-size: 40pt;
+}
+main h3{
+    font-size: 20pt;
+    /*text-align: center;*/
+    /*white-space: nowrap;*/
+    font-family: Arial;
+    font-weight: bold;
+    margin: 0px;
+    color: white;
+}
+
+main p{
+    font-size: 12pt;
+    /*text-align: center;*/
+    /*white-space: nowrap;*/
+    font-family: Arial;
+    font-weight: normal;
+    margin: 0px;
+    color: lightgray;
+}
+
+.catalog {
+    display: flex;
+    gap: 20px;
+    padding: 50px 0 0 0;
+}
