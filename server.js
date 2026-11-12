@@ -1,0 +1,16 @@
+const HTTP = require("http");
+const FS = require("fs");
+const PATH = require("path");
+
+const PORT = process.env.port || 3000;
+
+const TYPES = { ".html": "text/html", ".css": "text/css", ".png": "image/png" };
+
+http.createServer((req, res) => {
+  let file = path.join("public", req.url === "/" ? "index.html" : req.url);
+  fs.readFile(file, (err, data) => {
+    if (err) { res.writeHead(404); res.end("Not found"); return; }
+    res.writeHead(200, { "Content-Type": TYPES[path.extname(file)] || "text/plain" });
+    res.end(data);
+  });
+}).listen(PORT, () => console.log("Running on port " + PORT));

@@ -60,6 +60,8 @@ main h1 {
     font-family: Arial;
     font-weight: bold;
     padding: 20px 0;
+    color: dimgray;
+
 }
 main h3{
     font-size: 20pt;
