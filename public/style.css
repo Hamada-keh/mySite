@@ -16,13 +16,23 @@ header {
 header h1 {
     margin: 0;    /* h1's default margin would add weird extra height */
     color: black;
+    font-size: 16pt;
+    font-weight: bold;
+}
+header p {
+    margin: 0;    /* p's default margin would add weird extra height */
+    color: lightgray;
     font-size: 12pt;
+    font-weight: normal;
+    font-style: italic;
 }
 
 nav a {
     color: black;
     text-decoration: none;   /* removes underline */
-    margin-left: 15px;       /* space between the links */
+    margin-left: 20px;       /* space between the links */
+    font-weight: bold;
+    font-style: italic;
 }
 
 body{
@@ -45,31 +55,11 @@ main {
 }
 main h1 {
     font-size: 70pt;
-    text-align: center;
-    white-space: nowrap;
+    text-align: left;
+    /*white-space: nowrap;*/
     font-family: Arial;
     font-weight: bold;
-    padding: 50px 0;
-}
-
-
-footer {
-    background-color: grey;
-    color: white;
-    text-align: center;
-    padding: 10px;
-    margin: 0px;
-}
-
-.square {
-    width: 400px;
-    height: 400px;
-    background-color: dimgrey;
-    border-color: white;
-    border-radius: 0pt;
-    border-width: 30pt;
-    padding: 10px 20px;
-    font-size: 40pt;
+    padding: 20px 0;
 }
 main h3{
     font-size: 20pt;
@@ -79,6 +69,69 @@ main h3{
     font-weight: bold;
     margin: 0px;
     color: white;
+}
+main h4 {
+    font-size: 10pt;
+    text-align: center;
+    /*white-space: nowrap;*/
+    font-family: Arial;
+    font-weight: bold;
+    /*padding: 50px 0;*/
+    color: black;
+}
+
+
+footer {
+    background-color: grey;
+    color: white;
+    text-align: right;
+    padding: 5px 25%;
+    margin: 0px;
+}
+
+.square {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: dimgrey;
+    border-color: white;
+    border-radius: 0pt;
+    border-width: 390pt;
+    padding: 10px 20px;
+    font-size: 40pt;
+}
+.square img {
+    /*width: 100%;
+    height: 100%;*/
+    object-fit: cover;
+    display: block;
+    /*object-position: left;*/
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;       /* swallows ALL free space above → glued to bottom */
+    align-self: flex-end;   /* in column direction, the cross axis is horizontal → right side */
+}
+.iconText {
+    /*width: 100px;
+    height: 50px;*/
+    /*background-color: dimgrey;*/
+    /*border-color: white;*/
+    /*border-radius: 0pt;*/
+    /*border-width: 390pt;*/
+    /*padding: 10px 20px;*/
+    font-size: 10pt;
+    font-weight: bold;
+    color: black;
+}
+.greeting {
+    font-size: 12pt;
+    font-weight: normal;
+    color: lightgray;
 }
 
 main p{
