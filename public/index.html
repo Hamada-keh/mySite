@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 
 <html>
+
     <head>
-        <title>Hamada.keh</title>
+        <title>HamadaKeh OFFICIAL</title>
         <link rel="stylesheet" href="style.css">
     </head>
+
     <body>
+
         <header>
+            <!--span class="greeting"-->
             <h1>Hamada.keh</h1>
-            <span class="greeting">"Hello World!"</span>
+            <p>"Hello World!"</p>
             <nav>
                 <a href="https://hamada-keh.itch.io/">
                     <img src="images/itchdotio.png" width="24" height="24" alt="Itch">
@@ -20,37 +24,97 @@
         </header>
 
         <main>
-            <h1>Working on a Fishing game..</h1>
-            <div class="catalog">
-                <div class="square">
-                    <h3>Farmaxing</h3>
-                    <p>A Farming incremental game where you farm, upgrade your instruments and buy more land while choosing when to sell the goods with the desired amount.</p>
-                    <!--<img src="https://img.itch.zone/aW1hZ2UvNDY4NzgwMC8yODM0NTM0MC5wbmc=/347x500/hyAOOm.png"  alt="Farmaxing screenshot">-->
-                    <div class="info">
-                        <img src="images/godotengine.png" width="24" height="24" alt="made in Godot Engine">
-                        <span class="iconText">GDScript</span>
+            <div class="featured"></div>
+
+            <section class="carousel">
+                <!--<button class="prev"><</button>-->
+                <div class="catalog">
+                    <div class="square">
+                        <h3>???</h3>
+                        <p>A new fishing game in developement</p>
+                        <div class="info">
+                            <img src="images/godotengine.png" width="24" height="24" alt="made in Godot Engine">
+                            <span class="iconText">GDS</span>
+                        </div>
+                    </div>
+
+                    <div class="square">
+                        <h3>Farmaxing</h3>
+                        <p>A Farming incremental game where you farm, upgrade your instruments and buy more land while choosing when to sell the goods with the desired amount.</p>
+                        <div class="info">
+                            <img src="images/godotengine.png" width="24" height="24" alt="made in Godot Engine">
+                            <span class="iconText">GDS</span>
+                        </div>
+                    </div>
+
+                    <div class="square">
+                        <h3>Shlap!</h3>
+                        <p>Play Rock paper scissor. Slap or get shlaped. Good luck!</p>
+
+                        <div class="info">
+                            <h5>Engine: </h5>
+                            <span class="info"><img src="images/godotengine.png" width="24" height="24" alt="made in Godot Engine"></span>
+                        </div>
+                        <div class="info">
+                            <h5>Language: </h5>
+                            <span class="iconText">GDS</span>
+                        </div>
+                    </div>
+
+                    <div class="square">
+                        <h3>Mail bird</h3>
+                        <p>A flappy bird like game made whith GamedevToolKit video on YT. Its my first game thats why its here</p>
+                        <div class="info">
+                            <img src="images/unity.png" width="24" height="24" alt="made in Unity Engine">
+                            <img src="images/csharp.png" width="24" height="24" alt="Writen in C# language">
+                        </div>
+                    </div>
+
+                    <div class="square">
+                        <h3>Mail bird</h3>
+                        <p>A flappy bird like game made whith GamedevToolKit video on YT. Its my first game thats why its here</p>
+                        <div class="info">
+                            <img src="images/unity.png" width="24" height="24" alt="made in Unity Engine">
+                            <img src="images/csharp.png" width="24" height="24" alt="Writen in C# language">
+                        </div>
+                    </div>
+
+                    <div class="square">
+                        <h3>Mail bird</h3>
+                        <p>A flappy bird like game made whith GamedevToolKit video on YT. Its my first game thats why its here</p>
+                        <div class="info">
+                            <img src="images/unity.png" width="24" height="24" alt="made in Unity Engine">
+                            <img src="images/csharp.png" width="24" height="24" alt="Writen in C# language">
+                        </div>
                     </div>
                 </div>
-                <div class="square">
-                    <h3>Shlap!</h3>
-                    <p>Play Rock paper scissor. Slap or get shlap. Good luck!</p>
-                    <div class="info">
-                        <img src="images/godotengine.png" width="24" height="24" alt="made in Godot Engine">
-                        <span class="iconText">GDScript</span>
-                    </div>
-                </div>
-                <div class="square">
-                    <h3>Mail bird</h3>
-                    <p>A flappy bird like game made whith GamedevToolKit video on YT. Its my first game thats why its here</p>
-                    <div class="info">
-                        <img src="images/unity.png" width="24" height="24" alt="made in Unity Engine">
-                        <span><img src="images/csharp.png" width="24" height="24" alt="Writen in C# language"></span>
-                    </div>
-                </div>
+                <!--<button class="next">></button>-->
+            </section>
+
+            <div class="skills">
+                <h3>Skills</h3>
             </div>
+
+            <section class="contact">
+                <h3>Send me a message</h3>
+
+                <form action="/messages" method="POST">
+                    <textarea
+                        name="message"
+                        placeholder="Write your message..."
+                        maxlength="2000"
+                        required
+                    ></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
         </main>
+
         <footer>
             <p>2026 HamadaKeh</p>
         </footer>
+
     </body>
+
 </html>
