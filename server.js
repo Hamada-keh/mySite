@@ -1,28 +1,20 @@
-const HTTP = require("http");
-const FS = require("fs");
-const PATH = require("path");
-const PORT = process.env.PORT || 3000;
-const TYPES = { ".html": "text/html", ".css": "text/css", ".png": "image/png" };
 
 require("dotenv").config();
+
+const express = require("express");
+const path = require("path");
 const pool = require("./config/db");
 
+const app = express();
+const PORT = process.env.PORT || 3000;
 
-
-HTTP.createServer((req, res) => {
-  let file = PATH.join("public", req.url === "/" ? "index.html" : req.url);
-  FS.readFile(file, (err, data) => {
-    if (err) { res.writeHead(404); res.end("Not found"); return; }
-    res.writeHead(200, { "Content-Type": TYPES[PATH.extname(file)] || "text/plain" });
-    res.end(data);
-  });
-}).listen(PORT, () => console.log("Running on port " + PORT));
-
-
-
+// Middleware
 app.use(express.urlencoded({ extended: true }));
 
+// Serve your website from the public folder
+app.use(express.static(path.join(__dirname, "public")));
 
+// Receive visitor messages
 app.post("/messages", async (req, res) => {
     try {
         const { message } = req.body;
@@ -47,3 +39,9 @@ app.post("/messages", async (req, res) => {
         res.status(500).send("Something went wrong.");
     }
 });
+
+// Start server
+app.listen(PORT, () => {
+    console.log("Running on port " + PORT);
+});
+
