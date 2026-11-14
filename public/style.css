@@ -14,8 +14,8 @@ header {
     font-weight: normal;
     text-box-trim: trim-both;
 
-    background-color: saddlebrown;
-    border: 1pt solid grey;
+    background-color: lightgray;
+    /*border: 1pt solid grey;*/
     color: gray;
 }
 
@@ -66,7 +66,7 @@ main {
     font-family: Arial;
     /*font-weight: bold;*/
     color: gray;
-    background-color: saddlebrown;
+    background-color: lightgray;
     /*align-items: center;*/
     text-box-trim: trim-both;
     margin: 0;
@@ -114,7 +114,7 @@ main h5 {
 }
 
 footer {
-    background-color: saddlebrown;
+    background-color: lightgray;
     color: grey;
     text-align: right;
     padding: 5px 25%;
@@ -178,22 +178,25 @@ hr {
     container-name: scroller;*/
 
     display: flex;
-    height: 300px;
+    height: 400px;
     width: 100%;
     /*background-color: red;*/
     border-radius: 0pt;
-    border: 1pt solid grey;
+    /*border: 1pt solid grey;*/
+    margin-top: 50px;
+    margin-bottom: 50px;
+    color: black;
 }
 
 .featuredBox {
     display: flex;
     flex-direction: column;
-
-    background-color: lightgray;
+    width: 100%;
+    /*background-color: ;*/
     padding: 50px 50px;
-    font-size: 100pt;
+    font-size: 50pt;
     gap: 20px;
-    border: 1pt solid grey;
+    /*border: 1pt solid grey;*/
 }
 
 .line {
@@ -208,20 +211,28 @@ hr {
     display: flex;
     flex-direction: column;
 
+    border-radius: 10px;
     width: 250px;
     height: 400px;
-    background-color: lightgray;
+    background-color: #cccccc;
+    /*color: white;*/
     padding: 20px 20px;
-    font-size: 40pt;
+    /*font-size: 40pt;*/
     gap: 20px;
-    border: 1pt solid grey;
+    /*border: 1pt solid grey;*/
 
     flex-shrink: 0;
     box-sizing: border-box;
 
     &:nth-child(1) {
-        background: linear-gradient(to top, green 25%, lightgray 25%);
+        background: linear-gradient(to right, green 25%, #cccccc 25%);
     }
+}
+.square p {
+    color: #999999;
+}
+.square h3 {
+    color: #4d4d4d;
 }
 .square img {
     /*width: 100%;
@@ -348,14 +359,55 @@ hr {
 }
 
 .skills {
+    /*padding: 20px;*/
     margin-top: 80px;
+    gap: 50px;
+    align-items: flex-start;
+
     display: flex;
-    height: 400px;
+    flex-direction: column;
+    /*flex-wrap: wrap;*/
+    min-height: 400px;
     width: 100%;
-    background-color: grey;
-    border: 1pt solid grey;
+    box-sizing: border-box;
+    /*background-color: grey;*/
+    /*border: 1pt solid grey;*/
+}
+.skillsBox {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: center;
+
+    height: 20px;
+    padding: 50px;
+
+    /*background-color: grey;*/
+    /*border: 1px solid lightgray;*/
+    gap: 10px;
 }
 
+.skillsContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.skills > h2 {
+    justify-content: start;
+    color: #4d4d4d;
+    margin: 0;
+    font-size: 24pt;
+}
+.skillsBox h2 {
+    color: #4d4d4d;
+    margin: 0;
+}
+
+.skillsBox p {
+    color: #808080;
+    font-size: 12pt;
+}
 
 .contact {
     margin-top: 80px;
@@ -371,6 +423,10 @@ hr {
     resize: vertical;
     box-sizing: border-box;
     font-family: Arial;
+    font-size: 12pt;
+    background-color: #e6e6e6;
+    border: 0;
+    border-radius: 10px;
 }
 
 .contact button {
