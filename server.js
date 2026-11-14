@@ -3,6 +3,8 @@ const FS = require("fs");
 const PATH = require("path");
 const PORT = process.env.PORT || 3000;
 const TYPES = { ".html": "text/html", ".css": "text/css", ".png": "image/png" };
+
+require("dotenv").config();
 const pool = require("./config/db");
 
 
