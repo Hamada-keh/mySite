@@ -109,7 +109,7 @@ main h5 {
     font-family: Arial;
     font-weight: normal;
     /*padding: 50px 0;*/
-    color: white;
+    color: grey;
     margin: 0;
 }
 
@@ -186,6 +186,7 @@ hr {
     margin-top: 50px;
     margin-bottom: 50px;
     color: black;
+    flex-wrap: nowrap;
 }
 
 .featuredBox {
@@ -193,9 +194,10 @@ hr {
     flex-direction: column;
     width: 100%;
     /*background-color: ;*/
-    padding: 50px 50px;
+    /*padding: 50px 50px;*/
     font-size: 50pt;
     gap: 20px;
+    flex-wrap: nowrap;
     /*border: 1pt solid grey;*/
 }
 
@@ -259,12 +261,13 @@ hr {
     align-items: center;
     gap: 10px;
     text-align: center;
+    color: black;
 }
 .info:first-of-type {
     margin-top: auto;    /* only the first info swallows the free space */
 }
 .info + .info {    /* every .info that follows another .info */
-    border-top: 0.5pt solid white;
+    border-top: 1pt solid grey;
     /*border-color: white;*/
     padding-top: 10px;
 }
@@ -279,7 +282,7 @@ hr {
     /*padding: 10px 20px;*/
     font-size: 15pt;
     font-weight: bold;
-    color: white;
+    color: black;
 }
 .greeting {
     font-size: 12pt;
