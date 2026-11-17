@@ -1,6 +1,9 @@
-/*change button icons to have a circle background
-give squares color pastel
-make stars popout*/
+/*
+[] #1c1c1e for featured background
+[] #f2f2f7 for featured text
+[] give squares color pastel
+[] make padding dynamic to adapt for phone
+*/
 
 
 
@@ -22,7 +25,8 @@ header {
 
     background-color: lightgray;
     /*border: 1pt solid grey;*/
-    color: gray;
+    color: #8e8e93;
+    font-family: "Adwaita Sans", sans-serif;
 }
 
 header h1 {
@@ -33,7 +37,7 @@ header h1 {
 }
 header p {
     /*margin: 0;    /* p's default margin would add weird extra height */
-    color: gray;
+    color: #8e8e93;
     font-size: 12pt;
     font-weight: normal;
     font-style: italic;
@@ -69,23 +73,21 @@ main {
     padding: 0px 25%;
     /*text-align: left;*/
     /*font-size: 30pt;*/
-    font-family: Arial;
     /*font-weight: bold;*/
-    color: gray;
+    color: #8e8e93;
     background-color: lightgray;
     /*align-items: center;*/
     text-box-trim: trim-both;
     margin: 0;
+    font-family: "Adwaita Sans", sans-serif;
 }
 main h1 {
-    font-size: 50pt;
+    font-size: 20pt;
     text-align: center;
     /*white-space: nowrap;*/
-    font-family: Arial;
     font-weight: bold;
     padding: 100px 0;
     color: white;
-    font-style: italic;
     margin: 0;
 
 }
@@ -93,7 +95,6 @@ main h3{
     font-size: 20pt;
     /*text-align: center;*/
     /*white-space: nowrap;*/
-    font-family: Arial;
     font-weight: bold;
     margin: 0;
     color: white;
@@ -102,7 +103,6 @@ main h4 {
     font-size: 12pt;
     text-align: center;
     /*white-space: nowrap;*/
-    font-family: Arial;
     font-weight: bold;
     /*padding: 50px 0;*/
     color: black;
@@ -112,30 +112,29 @@ main h5 {
     font-size: 12pt;
     text-align: left;
     /*white-space: nowrap;*/
-    font-family: Arial;
     font-weight: normal;
     /*padding: 50px 0;*/
     color: grey;
     margin: 0;
 }
 
-footer {
-    background-color: lightgray;
-    color: grey;
-    text-align: right;
-    padding: 5px 25%;
-    margin: 0;
-    text-box-trim: trim-both;
-}
-
 main p {
     font-size: 12pt;
     /*text-align: center;*/
     /*white-space: nowrap;*/
-    font-family: Arial;
     font-weight: normal;
     margin: 0;
     color: lightgray;
+}
+
+footer {
+    background-color: lightgray;
+    color: #8e8e93;
+    text-align: right;
+    padding: 5px 25%;
+    margin: 0;
+    text-box-trim: trim-both;
+    font-family: "Adwaita Sans", sans-serif;
 }
 
 hr {
@@ -146,22 +145,6 @@ hr {
     margin: 0;
     flex-shrink: 0;
 }
-
-/*.announcement {
-    /*display: flex;*/
-    /*flex-direction: column;*/
-    /*width: 1000px;*/
-    /*height: 10px;*/
-    /*background-color: green;*/
-    /*border-color: white;*/
-    /*border-radius: 0pt;*/
-    /*border-width: 10px;*/
-    /*padding: 20px 20px;*/
-    /*font-size: 40pt;*/
-    /*gap: 20px;*/
-    /*border: 1pt solid lightgray;*/
-    /*background: linear-gradient(to right, green 25%, lightgray 0%);*/
-/*}*/
 
 .prev,
 .next {
@@ -191,7 +174,7 @@ hr {
     /*border: 1pt solid grey;*/
     margin-top: 50px;
     margin-bottom: 50px;
-    color: black;
+
     flex-wrap: nowrap;
 }
 
@@ -199,20 +182,23 @@ hr {
     display: flex;
     flex-direction: column;
     width: 100%;
-    /*background-color: ;*/
-    /*padding: 50px 50px;*/
-    font-size: 50pt;
+    background-color: #1c1c1e;
+    padding: 20px;
+    font-size: 40pt;
+    font-weight: 700;
     gap: 20px;
     flex-wrap: nowrap;
-    /*border: 1pt solid grey;*/
+    color: #f2f2f7;
+    justify-content: center;
+    border-radius: 10px;
 }
 
-.line {
-    /*display: flex;*/
+/*.line {
+    display: flex;
     width: 1px;
     height: 100%;
-    background-color: gray;
-}
+    background-color: #;
+}*/
 
 
 .square {
@@ -223,11 +209,11 @@ hr {
     width: 250px;
     height: 400px;
     background-color: #cccccc;
-    /*color: white;*/
+
     padding: 20px 20px;
-    /*font-size: 40pt;*/
+
     gap: 20px;
-    /*border: 1pt solid grey;*/
+
 
     flex-shrink: 0;
     box-sizing: border-box;
@@ -237,17 +223,16 @@ hr {
     }
 }
 .square p {
-    color: #999999;
+    color: #8e8e93;
+    font-size: 10pt;
 }
 .square h3 {
     color: #4d4d4d;
+    font-size: 16pt;
 }
 .square img {
-    /*width: 100%;
-    height: 100%;*/
     object-fit: cover;
     display: block;
-    /*object-position: left;*/
 }
 
 .square::scroll-marker {
@@ -255,7 +240,7 @@ hr {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: gray;
+    background: #8e8e93;
 }
 
 .square::scroll-marker:target-current {
@@ -273,27 +258,20 @@ hr {
     margin-top: auto;    /* only the first info swallows the free space */
 }
 .info + .info {    /* every .info that follows another .info */
-    border-top: 1pt solid grey;
+    border-top: 2pt solid #c7c7cc;
     /*border-color: white;*/
     padding-top: 10px;
 }
 
 .iconText {
-    /*width: 100px;
-    height: 50px;*/
-    /*background-color: dimgrey;*/
-    /*border-color: white;*/
-    /*border-radius: 0pt;*/
-    /*border-width: 390pt;*/
-    /*padding: 10px 20px;*/
-    font-size: 15pt;
+    font-size: 12pt;
     font-weight: bold;
     color: black;
 }
 .greeting {
     font-size: 12pt;
     font-weight: normal;
-    color: gray;
+    color: #8e8e93;
 }
 
 .catalog {
@@ -368,7 +346,6 @@ hr {
 }
 
 .skills {
-    /*padding: 20px;*/
     margin-top: 150px;
     gap: 50px;
     align-items: flex-start;
@@ -379,8 +356,6 @@ hr {
     min-height: 400px;
     width: 100%;
     box-sizing: border-box;
-    /*background-color: grey;*/
-    /*border: 1pt solid grey;*/
 }
 .skillsBox {
     display: flex;
@@ -389,20 +364,17 @@ hr {
     justify-content: center;
 
     height: 20px;
-    padding: 50px;
-    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-bottom: 150px;
 
-    /*background-color: grey;*/
-    /*border: 1px solid lightgray;*/
     gap: 10px;
-    font-family: "Arial Rounded MT Bold", sans-serif;
+    font-family: "Adwaita Sans", sans-serif;
 }
 
 .skillsContainer {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    /*gap: 20px;*/
     margin: 0;
 
 }
@@ -411,13 +383,19 @@ hr {
     color: grey;
     margin: 0;
     font-size: 48pt;
+    padding-bottom: 30px;
 }
 .skillsBox h2 {
-    color: #4d4d4d;
+    color: #1c1c1e;
     margin: 0;
     font-size: 24pt;
 }
 
+.skillsBox h3 {
+    color: #0088ff;
+    margin: 0;
+    font-size: 24pt;
+}
 .skillsBox p {
     color: #808080;
     font-size: 12pt;
@@ -430,6 +408,7 @@ hr {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    font-family: "Adwaita Sans", sans-serif;
 }
 
 .contact textarea {
@@ -438,11 +417,12 @@ hr {
     padding: 12px;
     resize: vertical;
     box-sizing: border-box;
-    font-family: Arial;
+
     font-size: 12pt;
-    background-color: #e6e6e6;
+    background-color: #f2f2f7;
     border: 0;
     border-radius: 10px;
+    font-family: "Adwaita Sans", sans-serif;
 }
 
 .contact button {
@@ -451,7 +431,7 @@ hr {
     background-color: #0088ff;
     border-radius: 20px;
     color: white;
-    font-family: Arial;
+
     font-size: 12pt;
 
 }
