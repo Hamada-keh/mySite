@@ -1,6 +1,6 @@
 /*
-[] #1c1c1e for featured background
-[] #f2f2f7 for featured text
+[x] #1c1c1e for featured background
+[x] #f2f2f7 for featured text
 [] give squares color pastel
 [] make padding dynamic to adapt for phone
 */
@@ -219,7 +219,8 @@ hr {
     box-sizing: border-box;
 
     &:nth-child(1) {
-        background: linear-gradient(to right, #0088ff 25%, #cccccc 25%);
+        /*background: linear-gradient(to right, #0088ff 25%, #cccccc 25%);*/
+        background: linear-gradient(to right, #c7c7cc 20%, #d2d2d2 25%);
     }
 }
 .square p {
@@ -258,7 +259,7 @@ hr {
     margin-top: auto;    /* only the first info swallows the free space */
 }
 .info + .info {    /* every .info that follows another .info */
-    border-top: 2pt solid #c7c7cc;
+    border-top: 2pt solid #aeaeb2;
     /*border-color: white;*/
     padding-top: 10px;
 }
@@ -272,6 +273,7 @@ hr {
     font-size: 12pt;
     font-weight: normal;
     color: #8e8e93;
+
 }
 
 .catalog {
@@ -315,7 +317,7 @@ hr {
     left: -50px;
     top: 50%;
     transform: translateY(-50%);
-    content: "<";
+    content: " ";
 }
 /* NEXT BUTTON */
 .catalog::scroll-button(right) {
@@ -323,13 +325,13 @@ hr {
     right: -50px;
     top: 50%;
     transform: translateY(-50%);
-    content: ">";
+    content: " ";
 }
 
 
 /* STYLE BOTH BUTTONS */
 .catalog::scroll-button(*) {
-  background: #8e8e93;
+  background: #1c1c1e;
   color: white;
   font-size: 20pt;
   /*border: 1px solid #58A6FF;*/
@@ -380,7 +382,7 @@ hr {
 }
 .skills > h2 {
     justify-content: start;
-    color: grey;
+    color: #aeaeb2;
     margin: 0;
     font-size: 48pt;
     padding-bottom: 30px;
@@ -392,7 +394,7 @@ hr {
 }
 
 .skillsBox h3 {
-    color: #0088ff;
+    color: #1c1c1e;
     margin: 0;
     font-size: 24pt;
 }
@@ -428,10 +430,20 @@ hr {
 .contact button {
     padding: 10px 20px;
     cursor: pointer;
-    background-color: #0088ff;
-    border-radius: 20px;
+    background-color: #1c1c1e;
+    border-radius: 50px;
     color: white;
-
     font-size: 12pt;
+}
 
+.rainbow {
+    height: 3px;
+    flex: 1;
+    background: linear-gradient(to right, #e40611 , #f6bb00 ,  #02a394 ,  #0071b7 );
+}
+
+.white {
+    height: 3px;
+    flex: 1;
+    background: linear-gradient(to right, #c7c7cc );
 }
