@@ -1,42 +1,103 @@
 /*
 [x] #1c1c1e for featured background
 [x] #f2f2f7 for featured text
-[] give squares color pastel
-[] make padding dynamic to adapt for phone
+[x] give squares color pastel
+[x] make padding dynamic to adapt for phone
 */
 
 
+@font-face {
+  font-family: "Adwaita Sans";
+  src: url("/fonts/adwaita-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
-header {
+@font-face {
+  font-family: "Adwaita Sans";
+  src: url("/fonts/adwaita-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Adwaita Sans";
+  src: url("/fonts/adwaita-sans-latin-900-normal.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.headerBox {
     display: flex;
     flex-direction: row;
-    align-items: center;              /* vertically center everything on the row */
-    justify-content: space-between;  /* title pinned left, nav pinned right*/
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 
-    gap: 20px;                       /* safety spacing between them */
-    margin: 0;
-    padding: 20px 25% 0 25%;
+    /*background-color: #8e8e93;      /* page color */
+    backdrop-filter: blur(70px);
+    /*background-color: (145, 145, 145, 0.9);*/
+    /*rgba(145, 145, 145, 0.6)*/
+    /*(163, 143, 143, 0.7)*/
+    /*border: rgba(101, 101, 101, 0.5), solid, 2px;*/
+    /*border-radius: 30px;*/
+    padding: 20px 20px;
+}
+
+header,
+main,
+footer {
+  width: min(100% - 85px, 1200px);
+  margin-inline: auto;
+  background-color: transparent;
+  font-family: "Adwaita Sans", sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /*margin: 0;*/
+    font-family: "Adwaita Sans", sans-serif;
+    background-color: rgba(176, 176, 176, 1);
+}
+
+header {
+    /*display: flex;
+    flex-direction: row;
+    align-items: center;              /* vertically center everything on the row */
+    /*justify-content: space-between;  /* title pinned left, nav pinned right*/
+
+    position: sticky;
+    top: 10px;
+    z-index: 10;
+
+    gap: 30px;                       /* safety spacing between them */
+    /*margin: 0;*/
+    /*padding: 0px 25% 0 25%;*/
 
     text-align: center;
     font-size: 12pt;
-    font-family: Arial;
     font-weight: normal;
     text-box-trim: trim-both;
 
-    background-color: lightgray;
+    background-color: transparent;
     /*border: 1pt solid grey;*/
     color: #8e8e93;
     font-family: "Adwaita Sans", sans-serif;
 }
 
 header h1 {
-    /*margin: 0;    /* h1's default margin would add weird extra height */
-    color: black;
+    margin: 0;    /* h1's default margin would add weird extra height */
+    color: #1c1c1e;
     font-size: 16pt;
     font-weight: bold;
 }
 header p {
-    /*margin: 0;    /* p's default margin would add weird extra height */
+    margin: 0;    /* p's default margin would add weird extra height */
     color: #8e8e93;
     font-size: 12pt;
     font-weight: normal;
@@ -50,19 +111,14 @@ nav {
     gap: 20px;
 }
 nav a {
-    color: black;
-
-    /*display: flex;
-    flex-direction: row;*/
+    color: rgba(101, 101, 101, 1);
+    font-weight: bold;
+    font-size: 16pt;
+    text-decoration: none;
 }
-
-body{
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    margin: 0;
+nav a:hover {
+    text-decoration: underline;
 }
-
 
 main {
     display: flex;
@@ -70,24 +126,24 @@ main {
 
     overflow: visible;
     flex: 1;
-    padding: 0px 25%;
+    /*padding: 0px 25%;*/
     /*text-align: left;*/
     /*font-size: 30pt;*/
     /*font-weight: bold;*/
     color: #8e8e93;
-    background-color: lightgray;
+    background-color: transparent;
     /*align-items: center;*/
     text-box-trim: trim-both;
-    margin: 0;
+    /*margin: 0;*/
     font-family: "Adwaita Sans", sans-serif;
 }
 main h1 {
-    font-size: 20pt;
+    font-size: 16pt;
     text-align: center;
     /*white-space: nowrap;*/
     font-weight: bold;
     padding: 100px 0;
-    color: white;
+    /*color: white;*/
     margin: 0;
 
 }
@@ -97,7 +153,7 @@ main h3{
     /*white-space: nowrap;*/
     font-weight: bold;
     margin: 0;
-    color: white;
+    /*color: white;*/
 }
 main h4 {
     font-size: 12pt;
@@ -128,11 +184,11 @@ main p {
 }
 
 footer {
-    background-color: lightgray;
+    background-color: transparent;
     color: #8e8e93;
     text-align: right;
-    padding: 5px 25%;
-    margin: 0;
+    /*padding: 5px 25%;*/
+    /*margin: 0;*/
     text-box-trim: trim-both;
     font-family: "Adwaita Sans", sans-serif;
 }
@@ -146,22 +202,14 @@ hr {
     flex-shrink: 0;
 }
 
-.prev,
-.next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 2;
+
+.greeting {
+    font-size: 12pt;
+    font-weight: normal;
+    color: #1c1c1e;
 }
 
-.prev {
-  left: -50px;
-}
-
-.next {
-  right: -50px;
-}
-
+/********************************************************************************/
 .featured {
     /*container-type: scroll-state;
     container-name: scroller;*/
@@ -182,15 +230,15 @@ hr {
     display: flex;
     flex-direction: column;
     width: 100%;
-    background-color: #1c1c1e;
+    /*background-color: #f2f2f7;*/
     padding: 20px;
     font-size: 40pt;
     font-weight: 700;
     gap: 20px;
     flex-wrap: nowrap;
-    color: #f2f2f7;
+    color: #1c1c1e;
     justify-content: center;
-    border-radius: 10px;
+    border-radius: 0px;
 }
 
 /*.line {
@@ -200,29 +248,32 @@ hr {
     background-color: #;
 }*/
 
-
+/********************************************************************************/
 .square {
     display: flex;
     flex-direction: column;
 
-    border-radius: 10px;
+    border-radius: 30px;
+    /*border-width: ;*/
+    border: #8e8e93, solid, 2px;
     width: 250px;
     height: 400px;
     background-color: #cccccc;
 
     padding: 20px 20px;
-
     gap: 20px;
-
 
     flex-shrink: 0;
     box-sizing: border-box;
-
-    &:nth-child(1) {
-        /*background: linear-gradient(to right, #0088ff 25%, #cccccc 25%);*/
-        background: linear-gradient(to right, #c7c7cc 20%, #d2d2d2 25%);
-    }
 }
+
+.square:nth-child(1) { background: linear-gradient(to right, #919191 20%, transparent 25%); }
+.square:nth-child(2) { background: #f3eed9; }
+.square:nth-child(3) { background: #f3dada; }
+.square:nth-child(4) { background: #f4e5d9; }
+.square:nth-child(5) { background: #dfdfed; }
+.square:nth-child(6) { background: #d9e7f2; }
+
 .square p {
     color: #8e8e93;
     font-size: 10pt;
@@ -248,20 +299,37 @@ hr {
     background: white;
 }
 
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.prev {
+  left: -50px;
+}
+
+.next {
+  right: -50px;
+}
+
 .info {
     display: flex;
     align-items: center;
     gap: 10px;
     text-align: center;
     color: black;
+    justify-content: space-between;
 }
 .info:first-of-type {
     margin-top: auto;    /* only the first info swallows the free space */
 }
 .info + .info {    /* every .info that follows another .info */
     border-top: 2pt solid #aeaeb2;
-    /*border-color: white;*/
     padding-top: 10px;
+    margin-top: -10px;
 }
 
 .iconText {
@@ -269,13 +337,8 @@ hr {
     font-weight: bold;
     color: black;
 }
-.greeting {
-    font-size: 12pt;
-    font-weight: normal;
-    color: #8e8e93;
 
-}
-
+/********************************************************************************/
 .catalog {
     display: flex;
     flex: 1;
@@ -346,6 +409,7 @@ hr {
     opacity: 0.3;
     cursor: not-allowed;
 }
+/********************************************************************************/
 
 .skills {
     margin-top: 150px;
@@ -402,8 +466,8 @@ hr {
     color: #808080;
     font-size: 12pt;
     margin: 0;
-
 }
+/********************************************************************************/
 
 .contact {
     margin-top: 80px;
@@ -436,14 +500,16 @@ hr {
     font-size: 12pt;
 }
 
+/********************************************************************************/
 .rainbow {
-    height: 3px;
+    height: 1px;
     flex: 1;
-    background: linear-gradient(to right, #e40611 , #f6bb00 ,  #02a394 ,  #0071b7 );
+    /*background: linear-gradient(to right, #fa0001 0% 25%,  #ea0bef 25% 50%, #0f01f3 50% 75%,  #fefe03 75% 100%);*/
+    background-color: transparent;
 }
 
 .white {
-    height: 3px;
+    height: 1px;
     flex: 1;
-    background: linear-gradient(to right, #c7c7cc );
+    background-color: transparent;
 }
