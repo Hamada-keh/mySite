@@ -256,7 +256,7 @@ hr {
     padding: 12px;
 }
 .commitGrid .cell {
-    background-color: #1c1c1e;
+    background-color: #30363d;
     border-radius: 2px;
     transform: scale(0);
     transition: transform 0.18s;

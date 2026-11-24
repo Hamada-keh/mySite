@@ -10,13 +10,14 @@ const HOLD_WHEN_EMPTY = 500;
 const GREENS = ["#39d353", "#26a641", "#006d32", "#0e4429"];
 
 const TOTAL = ROWS * COLS;
-const GRID = document.getElementById("commitGrid");
-const CELLS = [];
+const grid = document.getElementById("commitGrid");
+const cells = [];
 
 for (let i = 0; i < TOTAL; i++) {
-  const CELL = document.createElement("cell");
+  const cell = document.createElement("div");
+  cell.className = "cell";
   grid.appendChild(cell);
-  CELLS.push(cell);
+  cells.push(cell);
 }
 
 let fillIdx = 0;
@@ -31,7 +32,7 @@ function light(cell) {
 
 function tick() {
   if (filling) {
-    light(CELLS[fillIdx]);
+    light(cells[fillIdx]);
     fillIdx++;
 
     if (fillIdx === TOTAL) {
@@ -42,7 +43,7 @@ function tick() {
     }
   }
   else {
-    CELLS[drainIdx].classList.remove("on");
+    cells[drainIdx].classList.remove("on");
     drainIdx++;
 
     if (drainIdx === TOTAL) {
