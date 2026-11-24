@@ -3,7 +3,7 @@
 
 const ROWS = 7;
 const COLS = 52;
-const SPEED = 40;
+const SPEED = 10;
 const HOLD_WHEN_FULL = 1000;
 const HOLD_WHEN_EMPTY = 500;
 

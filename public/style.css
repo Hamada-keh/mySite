@@ -52,7 +52,7 @@
 header,
 main,
 footer {
-  width: min(100% - 85px, 1200px);
+  width: min(100% - 85px, 1500px);
   margin-inline: auto;
   background-color: transparent;
   font-family: "Adwaita Sans", sans-serif;
@@ -195,14 +195,14 @@ footer {
     font-family: "Adwaita Sans", sans-serif;
 }
 
-hr {
+/*hr {
     border: 0;
     height: 1px;
     width: 100%;
     background-color: lightgray;
     margin: 0;
     flex-shrink: 0;
-}
+}*/
 
 
 .greeting {
@@ -246,12 +246,14 @@ hr {
 }
 
 .commitGrid {
+    --cell: 8px;
     display: grid;
-    grid-template-rows: repeat(7, 14px);
+
+    grid-template-rows: repeat(7, var(--cell));
     grid-auto-flow: column;
-    grid-auto-columns: 14px;
-    gap: 3px;
-    background-color: #1c1c1e;
+    grid-auto-columns: var(--cell);
+    gap: 2px;
+    /*background-color: #1c1c1e;*/
     border-radius: 10px;
     padding: 12px;
 }
@@ -259,7 +261,7 @@ hr {
     background-color: #30363d;
     border-radius: 2px;
     transform: scale(0);
-    transition: transform 0.18s;
+    transition: transform 0.1s;
 }
 .commitGrid .cell.on {
     transform: scale(1);
