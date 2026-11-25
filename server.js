@@ -23,7 +23,7 @@ app.post("/messages", async (req, res) => {
             return res.status(400).send("Message cannot be empty.");
         }
 
-        if (message.length > 2000) {
+        if (message.length > 3000) {
             return res.status(400).send("Message is too long.");
         }
 

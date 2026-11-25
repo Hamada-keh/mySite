@@ -57,3 +57,41 @@ function tick() {
 }
 
 tick();
+
+
+
+// Contact form: send in the background, stay on the page
+const form = document.getElementById("contactForm");
+const statusLine = document.getElementById("formStatus");
+const sendButton = form.querySelector("button");
+const textarea = form.querySelector("textarea");
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  sendButton.disabled = true;
+  statusLine.hidden = false;
+  statusLine.className = "";
+  statusLine.textContent = "Sending...";
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new URLSearchParams(new FormData(form))
+    });
+
+    if (response.ok) {
+      statusLine.textContent = "Message sent!";
+      statusLine.className = "success";
+      textarea.value = "";
+    } else {
+      statusLine.textContent = await response.text();
+      statusLine.className = "error";
+    }
+  } catch {
+    statusLine.textContent = "Something went wrong, try again.";
+    statusLine.className = "error";
+  } finally {
+    sendButton.disabled = false;
+  }
+});
