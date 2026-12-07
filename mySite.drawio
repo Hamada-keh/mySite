@@ -1,0 +1,100 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="RhKNEM80qAK5UMFAOHWD">
+    <mxGraphModel dx="2531" dy="1063" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-3" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-1" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Visitor" vertex="1">
+          <mxGeometry height="60" width="30" x="-90" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-5" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-12" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-4" value="&lt;p&gt;Express serve&lt;/p&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-11" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-12" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="185" y="270" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-9" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-4" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-8" value="&lt;p&gt;browser load&lt;/p&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-4" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;" value="&lt;p&gt;public/index.html&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-8" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;" value="&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;code&gt;style.css&lt;/code&gt;, &lt;code&gt;script.js,&amp;nbsp;&lt;/code&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;fonts and images&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="645" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-14" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-10" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-15" connectable="0" parent="vj8NHQTbuMtaGVDO7dHd-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;p&gt;script.js send message to&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="-2" as="geometry">
+            <mxPoint x="13" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="&lt;p&gt;submit message&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="145" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Open Site" vertex="1">
+          <mxGeometry height="80" width="80" x="145" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-17" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-13" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-18" connectable="0" parent="vj8NHQTbuMtaGVDO7dHd-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Saves message in" vertex="1">
+          <mxGeometry relative="1" x="0.225" y="-3" as="geometry">
+            <mxPoint x="-19" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-21" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-13" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-13" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="&lt;p&gt;server.js&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-16" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="&lt;p&gt;PostgriSQL table of messages. Through db.js&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-26" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-19" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-27" connectable="0" parent="vj8NHQTbuMtaGVDO7dHd-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="read query in beaver app" vertex="1">
+          <mxGeometry relative="1" x="-0.1169" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-19" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Me" vertex="1">
+          <mxGeometry height="60" width="30" x="1270" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-20" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="INSERT INTO messages (message) VALUES ($1)&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="295" x="322.5" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-30" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-24" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-24" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="&lt;span style=&quot;padding: 0px 0px 0px 2px;&quot;&gt;&lt;span style=&quot;color: rgb(204, 204, 204); font-family: monospace; font-size: 10pt; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(115, 158, 202); font-weight: bold;&quot;&gt;SELECT&lt;/span&gt; * &lt;span style=&quot;color: rgb(115, 158, 202); font-weight: bold;&quot;&gt;FROM&lt;/span&gt; &lt;span style=&quot;color: rgb(204, 155, 117);&quot;&gt;public&lt;/span&gt;.&lt;span style=&quot;color: rgb(183, 136, 211);&quot;&gt;messages&lt;/span&gt; &lt;span style=&quot;color: rgb(115, 158, 202); font-weight: bold;&quot;&gt;ORDER&lt;/span&gt; &lt;span style=&quot;color: rgb(115, 158, 202); font-weight: bold;&quot;&gt;BY&lt;/span&gt; &lt;span style=&quot;color: rgb(0, 184, 184);&quot;&gt;created_at&lt;/span&gt; &lt;span style=&quot;color: rgb(115, 158, 202); font-weight: bold;&quot;&gt;DESC&lt;/span&gt;&lt;span style=&quot;color: rgb(238, 204, 100);&quot;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="500" x="530" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-29" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-28" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Schema.sql (table blueprint)" vertex="1">
+          <mxGeometry height="60" width="120" x="930" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-32" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-31" style="shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vj8NHQTbuMtaGVDO7dHd-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Stored in Render" vertex="1">
+          <mxGeometry height="30" width="60" x="860" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
