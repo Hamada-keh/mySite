@@ -8,14 +8,11 @@ const pool = require("./config/db");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Middleware
-app.use(express.urlencoded({ extended: true }));
+app.use(express.urlencoded({ extended: true })); // Middleware
 
-// Serve your website from the public folder
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname, "public"))); // Serve your website from the public folder
 
-// Receive visitor messages
-app.post("/messages", async (req, res) => {
+app.post("/messages", async (req, res) => { // Receive visitor messages
   try {
     const { message } = req.body;
 
@@ -45,7 +42,6 @@ app.get("/messages", async (req, res) => {
   res.json(result.rows);   // the table content, as JSON
 });
 
-// Start server
-app.listen(PORT, () => {
+app.listen(PORT, () => { // Start server
     console.log("Running on port " + PORT);
 });

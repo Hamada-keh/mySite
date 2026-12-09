@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="RhKNEM80qAK5UMFAOHWD">
-    <mxGraphModel dx="2876" dy="1278" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2519" dy="1057" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -54,7 +54,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="vj8NHQTbuMtaGVDO7dHd-21" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-13" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-20" value="">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" x="-0.2299" as="geometry">
+            <Array as="points">
+              <mxPoint x="588" y="380" />
+            </Array>
+            <mxPoint x="670" y="390" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="vj8NHQTbuMtaGVDO7dHd-13" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="&lt;p&gt;server.js&lt;/p&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="410" y="350" as="geometry" />
@@ -74,7 +79,7 @@
           <mxGeometry height="60" width="30" x="1270" y="625" as="geometry" />
         </mxCell>
         <mxCell id="vj8NHQTbuMtaGVDO7dHd-20" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;gradientColor=none;rounded=0;glass=0;" value="INSERT INTO messages (message) VALUES ($1)&amp;nbsp;" vertex="1">
-          <mxGeometry height="30" width="295" x="322.5" y="440" as="geometry" />
+          <mxGeometry height="30" width="295" x="440" y="480" as="geometry" />
         </mxCell>
         <mxCell id="vj8NHQTbuMtaGVDO7dHd-30" edge="1" parent="1" source="vj8NHQTbuMtaGVDO7dHd-24" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="vj8NHQTbuMtaGVDO7dHd-16">
           <mxGeometry relative="1" as="geometry" />
