@@ -39,3 +39,4 @@ schema.sql -> creates the messages table. it isn’t automatically run when the 
 ---
 # Todo
 - [ ] Add sound for (git commit js animation)
+- [ ] check if there is sesnsitive info in repo, then make it public
