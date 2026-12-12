@@ -1,6 +1,5 @@
 
 first web app (mySite)
-Hosted in Render
 Deployed in Render
 
 + Portfolio website.
@@ -34,7 +33,7 @@ schema.sql -> creates the messages table. it isn’t automatically run when the 
 ==DELETE FROM public.messages WHERE id = 5;
 
 ## Command to read:
-==🟡SELECT * FROM public.messages ORDER BY created_at DESC;
+==SELECT * FROM public.messages ORDER BY created_at DESC;
 
 
 ---
